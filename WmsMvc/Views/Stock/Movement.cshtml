@@ -1,0 +1,32 @@
+﻿@model WmsMvc.ViewModels.StockMovementViewModel
+
+<h2>Movimentação de Estoque</h2>
+
+<form asp-action="Movement" method="post">
+
+    <div>
+        <label>Produto</label>
+        <select asp-for="ProductId" asp-items="Model.Products"></select>
+    </div>
+
+    <div>
+        <label>Localização</label>
+        <select asp-for="LocationId" asp-items="Model.Locations"></select>
+    </div>
+
+    <div>
+        <label>Quantidade</label>
+        <input asp-for="Quantity" />
+    </div>
+
+    <div>
+        <label>Tipo</label>
+        <select asp-for="Type">
+            <option value="1">Entrada</option>
+            <option value="2">Saída</option>
+        </select>
+    </div>
+
+    <button type="submit">Salvar</button>
+
+</form>

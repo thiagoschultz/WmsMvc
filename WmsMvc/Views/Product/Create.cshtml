@@ -1,0 +1,22 @@
+﻿@model WmsMvc.Models.Product
+
+<h2>Novo Produto</h2>
+
+<form asp-action="Create">
+    <div>
+        <label>Nome</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>SKU</label>
+        <input asp-for="SKU" />
+    </div>
+
+    <div>
+        <label>Preço</label>
+        <input asp-for="Price" />
+    </div>
+
+    <button type="submit">Salvar</button>
+</form>
